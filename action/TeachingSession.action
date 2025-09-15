@@ -1,0 +1,12 @@
+# TeachingSession.action
+
+# --- Request ---------------------------------------------------
+string session_type     # "POINT" | "FRAME" | "CALIB"
+---
+# --- Result ----------------------------------------------------
+bool   success
+string message
+---
+# --- Feedback --------------------------------------------------
+string              new_pose_label
+geometry_msgs/Pose  new_pose

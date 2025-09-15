@@ -1,0 +1,8 @@
+# RemovePose.srv
+
+# Request
+string pose_label 
+---
+# Response
+bool success
+string message

@@ -1,0 +1,9 @@
+# AddPoint.srv
+
+# Request
+geometry_msgs/Pose pose
+string pose_label
+---
+# Response
+bool success
+string message
