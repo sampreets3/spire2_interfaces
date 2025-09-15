@@ -3,7 +3,7 @@
   <name>spire2_interface</name>
   <version>0.1.0</version>
   <description>ROS2 Interfaces for Spire2</description>
-  <maintainer email="eliott.frohly@cea.fr">Eliott Frohly</maintainer>
+  <maintainer email="todo@todo.fr">Eliott Frohly</maintainer>
   <license>TODO: License declaration</license>
 
   <buildtool_depend>ament_cmake</buildtool_depend>
